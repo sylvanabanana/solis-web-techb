@@ -1,0 +1,5 @@
+export { Hero } from '@/components/Hero'
+export { CTA } from '@/components/CTA'
+export { ServicesGrid } from '@/components/ServicesGrid'
+export { PackagesGrid } from '@/components/PackagesGrid'
+export { PortfolioMock } from '@/components/PortfolioMock'
